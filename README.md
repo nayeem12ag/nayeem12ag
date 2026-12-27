@@ -2,7 +2,7 @@
 
 ### Entrepreneur · Creative Designer · Brand Builder · Problem Solver
 
-I build brands from the ground up, turning ideas into distinctive businesses through strategy, design and thoughtful problem-solving.
+With 8+ years of professional experience across Bangladesh and Australia, I build brands from the ground up, turning ideas into distinctive businesses through strategy, design and thoughtful problem-solving.
 
 [Explore my portfolio](https://nayeem12ag.github.io/nayeem12ag/) · [Download my CV](CV.pdf) · [LinkedIn](https://www.linkedin.com/in/nayeem12aug)
 
@@ -19,12 +19,16 @@ Brand establishment and guidelines, brand growth, brand strategy and analysis, m
 ## Professional experience
 
 - AG — Founder & Chairman, 2022–present
+- Edison Real Estate — property-sector experience, 2021
 - DigiCon Telecommunication Ltd. (Confidence Group) — Brand Manager, 2021
-- Jaguar Land Rover — Campaign & Sales Associate, 2019–2020
-- Mash Staffing and Activations — Brand & Activation Specialist, 2019–2020
+- Jaguar Land Rover / Range Rover — Campaign & Sales Associate, 2019–2020 (via Mash Staffing)
+- The Economist — Business Development Associate, Australia (via Mash Staffing)
+- Mash Staffing and Activations — Brand & Activation Specialist, 2019–2020; exposure to Google, Amazon, Range Rover and The Economist
 - Oppizi — Supervisor & Business Lead, 2018–2020
 - World Vision — Community Fundraiser, 2018–2020
+- Wesley Mission — community support, Australia
+- IDLC Finance — internship during BBA studies
 
 **Education:** Master of Commerce (Marketing), Macquarie University; BBA (Marketing), BRAC University.
 
-I am interested in building trusted, future-ready ventures at the intersection of design, real estate and business.
+I am interested in building trusted, future-ready ventures at the intersection of design, real estate and business. My long-term ambition is to support 1,000 young entrepreneurs in Bangladesh.
