@@ -19,11 +19,13 @@ Brand establishment and guidelines, brand growth, brand strategy and analysis, m
 ## Professional experience
 
 - AG — Founder & Chairman, 2022–present
+- Haisha Lifestyle & Furnishing — Founder & CEO
+- Forma Exclusive Interiors — Founder
 - Edison Real Estate — property-sector experience, 2021
 - DigiCon Telecommunication Ltd. (Confidence Group) — Brand Manager, 2021
-- Jaguar Land Rover / Range Rover — Campaign & Sales Associate, 2019–2020 (via Mash Staffing)
-- The Economist — Business Development Associate, Australia (via Mash Staffing)
-- Mash Staffing and Activations — Brand & Activation Specialist, 2019–2020; exposure to Google, Amazon, Range Rover and The Economist
+- Jaguar Land Rover / Range Rover — Campaign & Sales Associate, 2019–2020 (Mash Staffing Specialists campaign)
+- The Economist — Business Development Associate, Australia (Mash Staffing Specialists campaign). Travelled across Australia to promote the magazine and online subscriptions, engaging corporate and research professionals. Recorded 15 subscription sales in one day, worth $35–$100 per subscription.
+- Mash Staffing Specialists — Brand & Activation Specialist, 2019–2020; exposure to Google, Amazon, Range Rover and The Economist
 - Oppizi — Supervisor & Business Lead, 2018–2020
 - World Vision — Community Fundraiser, 2018–2020
 - Wesley Mission — community support, Australia
